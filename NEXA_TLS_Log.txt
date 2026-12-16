@@ -1,0 +1,647 @@
+﻿
+12-16 10:38:29.736 V/WindowManagerShell( 2462): Transition requested (#30025): android.os.BinderProxy@74324fb TransitionRequestInfo { type = OPEN, triggerTask = 
+TaskInfo{userId=0 taskId=22451 effectiveUid=10175 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] 
+flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main } baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} 
+realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=2862786891 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 
+token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1fd6918} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{f7b3f71 com.google.android.apps.chrome.Main} launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null 
+displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(192, 478 - 528, 1198) capturedLink=null 
+capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false 
+eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false 
+eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 720, 1640) 
+isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false mTopActivityRequestOrientation=-1 mStatusBarParent=null 
+mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{39276340 u0 com.android.chrome/com.google.android.apps.chrome.Main t22451} mTopActivityOrientation=-1 
+topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@734a156, appThread 
+= null, debugName = 10151:2466-com.android.systemui.shared.recents.system.WindowTransitionCompat$2, hyperRemoteTransition = null }, displayChange = null, flags = 0, 
+debugId = 30025 }
+12-16 10:38:29.737 I/SoScStageCoordinator( 2462): Transition requested:TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=22451 effectiveUid=10175 
+displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 
+cmp=com.android.chrome/com.google.android.apps.chrome.Main } baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} 
+realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=2862786891 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 
+token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1fd6918} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{f7b3f71 com.google.android.apps.chrome.Main} launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null 
+displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(192, 478 - 528, 1198) capturedLink=null 
+capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false 
+eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false 
+eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 720, 1640) 
+isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false mTopActivityRequestOrientation=-1 mStatusBarParent=null 
+mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{39276340 u0 com.android.chrome/com.google.android.apps.chrome.Main t22451} mTopActivityOrientation=-1 
+topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@734a156, appThread 
+= null, debugName = 10151:2466-com.android.systemui.shared.recents.system.WindowTransitionCompat$2, hyperRemoteTransition = null }, displayChange = null, flags = 0, 
+debugId = 30025 } isSoScActive:false triggerTask:TaskInfo{userId=0 taskId=22451 effectiveUid=10175 displayId=0 isRunning=true baseIntent=Intent { 
+act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main } 
+baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} 
+realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=2862786891 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 
+token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1fd6918} topActivityType=1 pictureInPictureParams=n
+12-16 10:38:29.739 I/CameraActivitySceneMode( 1729): decideSceneMode: ActivityStateChange activityName = org.chromium.chrome.browser.ChromeTabbedActivity, displayId = 0, 
+state = 2
+12-16 10:38:29.745 V/WindowManager( 1729): Sent Transition (#30025) createdAt=12-16 10:38:29.706 via request=TransitionRequestInfo { type = OPEN, triggerTask = 
+TaskInfo{userId=0 taskId=22451 effectiveUid=10175 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] 
+flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main } baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} 
+realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=2862786891 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 
+token=WCT{RemoteToken{56ef4e8 Task{1a5d21e #22451 type=standard A=10175:com.android.chrome}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false 
+launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{be4323d com.google.android.apps.chrome.Main} 
+launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false 
+locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(192, 478 - 528, 1198) capturedLink=null 
+capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false 
+eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false 
+eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 720, 1640) 
+isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false mTopActivityRequestOrientation=-1 mStatusBarParent=null 
+mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{39276340 u0 com.android.chrome/com.google.android.apps.chrome.Main t22451} mTopActivityOrientation=-1 
+topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@435ed04, appThread 
+= null, debugName = 10151:2466-com.android.systemui.shared.recents.system.WindowTransitionCompat$2, hyperRemoteTransition = null }, displayChange = null, flags = 0, 
+debugId = 30025 }
+12-16 10:38:29.747 I/SmartPower: com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/9000idle->background(135947ms) R(add to 
+whitelist) adj=702.
+12-16 10:38:29.748 D/MiuiDecorationController( 2462): relayout::taskId=22451, visible=false, bounds=Rect(0, 0 - 720, 1640), focused=true, oldImmersive=false, 
+newImmersive=false, windowMode=1, activityType=1, displayId=0, baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+callers=com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+12-16 10:38:29.749 D/MiuiFreeformModeController( 2462): onFocusTaskChanged taskInfo: TaskInfo{userId=0 taskId=22451 effectiveUid=10175 displayId=0 isRunning=true 
+baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main } 
+baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} 
+realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=2862786891 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 
+token=WCT{android.window.IWindowContainerToken$Stub$Proxy@d21c63a} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{ca342eb com.google.android.apps.chrome.Main} launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null 
+displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(192, 478 - 528, 1198) capturedLink=null 
+capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false 
+eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false 
+eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 720, 1640) 
+isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false mTopActivityRequestOrientation=-1 mStatusBarParent=null 
+mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{39276340 u0 com.android.chrome/com.google.android.apps.chrome.Main t22451} mTopActivityOrientation=-1 topActivityMainWindowFrame=null}
+12-16 10:38:29.752 D/KeyguardEditorHelper( 2462): onTopActivityMayChanged, topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}; 
+mState=IDEL
+12-16 10:38:29.759 D/MiuiDecorationController( 2462): relayout::taskId=22451, visible=true, bounds=Rect(0, 0 - 720, 1640), focused=true, oldImmersive=false, 
+newImmersive=false, windowMode=1, activityType=1, displayId=0, baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+callers=com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskChanging:110 
+com.android.wm.shell.freeform.FreeformTaskTransitionObserver.onTransitionReady:283 com.android.wm.shell.transition.Transitions.dispatchReady:241 
+com.android.wm.shell.transition.Transitions.onTransitionReady:280 com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda1.run:48 
+12-16 10:38:29.766 D/WindowTransitionCompat( 2466):  printLeash::taskInfo = TaskInfo{userId=0 taskId=22451 effectiveUid=10175 displayId=0 isRunning=true baseIntent=Intent 
+{ act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main } 
+baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} 
+realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=2862786891 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 
+token=WCT{android.window.IWindowContainerToken$Stub$Proxy@debcc01} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{f545aa6 com.google.android.apps.chrome.Main} launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null 
+displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(192, 478 - 528, 1198) capturedLink=null 
+capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false 
+eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false 
+eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 720, 1640) 
+isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false mTopActivityRequestOrientation=-1 mStatusBarParent=null 
+mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{39276340 u0 com.android.chrome/com.google.android.apps.chrome.Main t22451} mTopActivityOrientation=-1 topActivityMainWindowFrame=null}
+12-16 10:38:29.766 D/WindowTransitionCompat( 2466):  printLeash::taskInfo = TaskInfo{userId=0 taskId=1 effectiveUid=0 displayId=0 isRunning=true baseIntent=Intent { 
+act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.miui.home/.launcher.Launcher } 
+baseActivity=ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher} topActivity=ComponentInfo{com.miui.home/com.miui.home.launcher.Launcher} origActivity=null 
+realActivity=null numActivities=1 lastActiveTime=84768 supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true 
+minWidth=-1 minHeight=-1 defaultMinSize=200 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@ced5ce7} topActivityType=2 pictureInPictureParams=null 
+shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 68 - 0, 0) topActivityInfo=ActivityInfo{5092094 
+com.miui.home.launcher.Launcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=true isVisibleRequested=false 
+isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false 
+lastNonFullscreenBounds=Rect(192, 478 - 528, 1198) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 
+appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false isLetterboxEducationEnabled= 
+false isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false 
+topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 
+0 - 720, 1640) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false mTopActivityRequestOrientation=-2 mStatusBarParent=null 
+mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 isEmbedded=false shouldBeVisible=false isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{174641763 u0 com.miui.home/.launcher.Launcher t2} mTopActivityOrientation=-2 topActivityMainWindowFrame=null}
+12-16 10:38:29.776 D/MiuiDecorationController( 2462): relayout::taskId=22451, visible=true, bounds=Rect(0, 0 - 720, 1640), focused=true, oldImmersive=false, 
+newImmersive=false, windowMode=1, activityType=1, displayId=0, baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+callers=com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+12-16 10:38:29.786 W/RecentsModel( 2466): getRunningTask   taskInfo=TaskInfo{userId=0 taskId=22451 effectiveUid=10175 displayId=0 isRunning=true baseIntent=Intent { 
+act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main } 
+baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} 
+realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=2862786955 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 
+token=WCT{android.window.IWindowContainerToken$Stub$Proxy@80f01df} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{26fee2c com.google.android.apps.chrome.Main} launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null 
+displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(192, 478 - 528, 1198) capturedLink=null 
+capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false 
+eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false 
+eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 720, 1640) 
+isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false mTopActivityRequestOrientation=-1 mStatusBarParent=null 
+mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{39276340 u0 com.android.chrome/com.google.android.apps.chrome.Main t22451} mTopActivityOrientation=-1 topActivityMainWindowFrame=null}
+12-16 10:38:29.803 E/ActivityManagerWrapper( 2466):  mainTaskId=22448   userId=0   windowMode=1   isExcludedFromRecents=false   baseIntent=Intent { 
+act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity} }
+12-16 10:38:29.807 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22451, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main }, userId=0, lastActiveTime=2862786891, windowingMode=1, 
+isThumbnailBlur=false, isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+mHashCode=669761293}, title=Chrome, titleDescription=Chrome, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=true, isDockable=true, 
+baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, 
+cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.809 W/JobInfo (24163): Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#112' has a deadline with 
+no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-16 10:38:29.812 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22452, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.spotify.music/.MainActivity }, userId=0, lastActiveTime=2862680719, windowingMode=1, isThumbnailBlur=false, 
+isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.spotify.music/com.spotify.music.SpotifyMainActivity}, mHashCode=669791084}, title=Spotify, 
+titleDescription=Spotify, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{com.spotify.music/com.spotify.music.SpotifyMainActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, 
+cti1Task=, cti2Task=] 
+12-16 10:38:29.812 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22438, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.pinterest/.activity.PinterestActivity }, userId=0, lastActiveTime=2862658891, windowingMode=1, 
+isThumbnailBlur=false, isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.pinterest/com.pinterest.activityLibrary.activity.task.activity.MainActivity}, 
+mHashCode=669374010}, title=Pinterest, titleDescription=Pinterest, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{com.pinterest/com.pinterest.activityLibrary.activity.task.activity.MainActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, 
+cti1Key=, cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.812 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22450, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.telegram.messenger/.TurboIcon }, userId=0, lastActiveTime=2862575870, windowingMode=1, isThumbnailBlur=false, 
+isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivity}, mHashCode=669731502}, title=Telegram, 
+titleDescription=Telegram, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, 
+cti2Task=] 
+12-16 10:38:29.812 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22448, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.google.android.youtube/.app.honeycomb.Shell$HomeActivity }, userId=0, lastActiveTime=2862464114, 
+windowingMode=1, isThumbnailBlur=false, isAccessLocked=false, isScreening=false, 
+topActivity=ComponentInfo{com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.MainActivity}, mHashCode=669671920}, title=YouTube, 
+titleDescription=YouTube, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=true, isDockable=true, 
+baseActivity=ComponentInfo{com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.MainActivity}, isLocked=false, mNeedHide=false, 
+hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.812 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22441, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.nexa.vpn/.MainActivity }, userId=0, lastActiveTime=2862294279, windowingMode=1, isThumbnailBlur=false, 
+isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.nexa.vpn/com.nexa.vpn.MainActivity}, mHashCode=669463383}, title=NEXA VPN, titleDescription=NEXA 
+VPN, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, baseActivity=ComponentInfo{com.nexa.vpn/com.nexa.vpn.MainActivity}, 
+isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.812 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22447, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.settings/.MainSettings }, userId=0, lastActiveTime=2861190036, windowingMode=1, 
+isThumbnailBlur=false, isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.android.settings/com.android.settings.MiuiSettings}, mHashCode=669642129}, 
+title=Settings, titleDescription=Settings, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=true, isDockable=true, 
+baseActivity=ComponentInfo{com.android.settings/com.android.settings.MiuiSettings}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, 
+cti2Task=] 
+12-16 10:38:29.812 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22445, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.instagram.android cmp=com.instagram.android/.activity.MainTabActivity }, userId=0, lastActiveTime=2861102501, 
+windowingMode=1, isThumbnailBlur=true, isAccessLocked=false, isScreening=false, 
+topActivity=ComponentInfo{com.instagram.android/com.instagram.mainactivity.InstagramMainActivity}, mHashCode=669582547}, title=Instagram, titleDescription=Instagram, 
+bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{com.instagram.android/com.instagram.mainactivity.InstagramMainActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, 
+cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.812 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22435, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.piyush.music/.activities.main.MainActivity }, userId=0, lastActiveTime=2860920254, windowingMode=1, 
+isThumbnailBlur=false, isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.piyush.music/com.piyush.music.activities.main.MainActivity}, 
+mHashCode=669284637}, title=Oto Music, titleDescription=Oto Music, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{com.piyush.music/com.piyush.music.activities.main.MainActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, 
+cti1Task=, cti2Task=] 
+12-16 10:38:29.813 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22440, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN flg=0x14000000 
+cmp=com.android.settings/.Settings$TetherSettingsActivity }, userId=0, lastActiveTime=2860666987, windowingMode=1, isThumbnailBlur=false, isAccessLocked=false, 
+isScreening=false, topActivity=ComponentInfo{com.android.settings/com.android.settings.Settings$TetherSettingsActivity}, mHashCode=669433592}, title=Portable hotspot, 
+titleDescription=Settings Portable hotspot, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=true, isDockable=true, 
+baseActivity=ComponentInfo{com.android.settings/com.android.settings.Settings$TetherSettingsActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, 
+cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.816 D/WindowManagerShell( 2462): onActivityRestartAttempt: topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+wasVisible=true
+12-16 10:38:29.874 W/RecentsModel( 2466): getRunningTask   taskInfo=TaskInfo{userId=0 taskId=22451 effectiveUid=10175 displayId=0 isRunning=true baseIntent=Intent { 
+act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main } 
+baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} 
+origActivity=ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main} 
+realActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=2862787041 
+supportsSplitScreenMultiWindow=true mSoScDisplayMode=-1 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=200 
+token=WCT{android.window.IWindowContainerToken$Stub$Proxy@54be3a9} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 
+lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{e639d2e com.google.android.apps.chrome.Main} launchCookies=[] 
+positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isTopActivityNoDisplay=false isSleeping=false locusId=null 
+displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(192, 478 - 528, 1198) capturedLink=null 
+capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false 
+eligibleForLetterboxEducation= false topActivityInMiuiSizeCompat=false isLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false 
+eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 
+topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 720, 1640) 
+isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null 
+cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} isImmersive=false mTopActivityRequestOrientation=-1 mStatusBarParent=null 
+mNavBarParent=null mBehindAppLockPkg=null mOriginatingUid=0 isEmbedded=false shouldBeVisible=true isCreatedByOrganizer=false mIsCastMode=false mTopActivityMediaSize=null 
+mTopActivityRecordName=ActivityRecord{39276340 u0 com.android.chrome/com.google.android.apps.chrome.Main t22451} mTopActivityOrientation=-1 topActivityMainWindowFrame=null}
+12-16 10:38:29.902 D/RecentsImpl( 2466): mActivityStateObserver org.chromium.chrome.browser.ChromeTabbedActivity
+12-16 10:38:29.902 W/RecentsImpl( 2466): updateGestureWindowVisibleImpl, className=org.chromium.chrome.browser.ChromeTabbedActivity
+12-16 10:38:29.913 E/ActivityManagerWrapper( 2466):  mainTaskId=22448   userId=0   windowMode=1   isExcludedFromRecents=false   baseIntent=Intent { 
+act=android.intent.action.MAIN flag=270532608 cmp=ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity} }
+12-16 10:38:29.925 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22451, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.chrome/com.google.android.apps.chrome.Main }, userId=0, lastActiveTime=2862786891, windowingMode=1, 
+isThumbnailBlur=false, isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+mHashCode=669761293}, title=Chrome, titleDescription=Chrome, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=true, isDockable=true, 
+baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, 
+cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.930 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22452, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.spotify.music/.MainActivity }, userId=0, lastActiveTime=2862680719, windowingMode=1, isThumbnailBlur=false, 
+isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.spotify.music/com.spotify.music.SpotifyMainActivity}, mHashCode=669791084}, title=Spotify, 
+titleDescription=Spotify, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{com.spotify.music/com.spotify.music.SpotifyMainActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, 
+cti1Task=, cti2Task=] 
+12-16 10:38:29.930 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22438, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.pinterest/.activity.PinterestActivity }, userId=0, lastActiveTime=2862658891, windowingMode=1, 
+isThumbnailBlur=false, isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.pinterest/com.pinterest.activityLibrary.activity.task.activity.MainActivity}, 
+mHashCode=669374010}, title=Pinterest, titleDescription=Pinterest, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{com.pinterest/com.pinterest.activityLibrary.activity.task.activity.MainActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, 
+cti1Key=, cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.930 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22450, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.telegram.messenger/.TurboIcon }, userId=0, lastActiveTime=2862575870, windowingMode=1, isThumbnailBlur=false, 
+isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivity}, mHashCode=669731502}, title=Telegram, 
+titleDescription=Telegram, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, 
+cti2Task=] 
+12-16 10:38:29.930 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22448, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.google.android.youtube/.app.honeycomb.Shell$HomeActivity }, userId=0, lastActiveTime=2862464114, 
+windowingMode=1, isThumbnailBlur=false, isAccessLocked=false, isScreening=false, 
+topActivity=ComponentInfo{com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.MainActivity}, mHashCode=669671920}, title=YouTube, 
+titleDescription=YouTube, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=true, isDockable=true, 
+baseActivity=ComponentInfo{com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.MainActivity}, isLocked=false, mNeedHide=false, 
+hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.931 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22441, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.nexa.vpn/.MainActivity }, userId=0, lastActiveTime=2862294279, windowingMode=1, isThumbnailBlur=false, 
+isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.nexa.vpn/com.nexa.vpn.MainActivity}, mHashCode=669463383}, title=NEXA VPN, titleDescription=NEXA 
+VPN, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, baseActivity=ComponentInfo{com.nexa.vpn/com.nexa.vpn.MainActivity}, 
+isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.931 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22447, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.android.settings/.MainSettings }, userId=0, lastActiveTime=2861190036, windowingMode=1, 
+isThumbnailBlur=false, isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.android.settings/com.android.settings.MiuiSettings}, mHashCode=669642129}, 
+title=Settings, titleDescription=Settings, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=true, isDockable=true, 
+baseActivity=ComponentInfo{com.android.settings/com.android.settings.MiuiSettings}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, cti1Task=, 
+cti2Task=] 
+12-16 10:38:29.931 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22445, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.instagram.android cmp=com.instagram.android/.activity.MainTabActivity }, userId=0, lastActiveTime=2861102501, 
+windowingMode=1, isThumbnailBlur=true, isAccessLocked=false, isScreening=false, 
+topActivity=ComponentInfo{com.instagram.android/com.instagram.mainactivity.InstagramMainActivity}, mHashCode=669582547}, title=Instagram, titleDescription=Instagram, 
+bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{com.instagram.android/com.instagram.mainactivity.InstagramMainActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, 
+cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:29.931 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22435, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN 
+cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.piyush.music/.activities.main.MainActivity }, userId=0, lastActiveTime=2860920254, windowingMode=1, 
+isThumbnailBlur=false, isAccessLocked=false, isScreening=false, topActivity=ComponentInfo{com.piyush.music/com.piyush.music.activities.main.MainActivity}, 
+mHashCode=669284637}, title=Oto Music, titleDescription=Oto Music, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=false, isDockable=true, 
+baseActivity=ComponentInfo{com.piyush.music/com.piyush.music.activities.main.MainActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, cti2Key=, 
+cti1Task=, cti2Task=] 
+12-16 10:38:29.931 D/RecentsTaskLoader( 2466): reloadTasksData [TaskKey{id=22440, stackId=0, baseIntent=Intent { act=android.intent.action.MAIN flg=0x14000000 
+cmp=com.android.settings/.Settings$TetherSettingsActivity }, userId=0, lastActiveTime=2860666987, windowingMode=1, isThumbnailBlur=false, isAccessLocked=false, 
+isScreening=false, topActivity=ComponentInfo{com.android.settings/com.android.settings.Settings$TetherSettingsActivity}, mHashCode=669433592}, title=Portable hotspot, 
+titleDescription=Settings Portable hotspot, bounds=null, isLaunchTarget=false, isStackTask=true, isSystemApp=true, isDockable=true, 
+baseActivity=ComponentInfo{com.android.settings/com.android.settings.Settings$TetherSettingsActivity}, isLocked=false, mNeedHide=false, hasMultipleTasks=false, cti1Key=, 
+cti2Key=, cti1Task=, cti2Task=] 
+12-16 10:38:30.086 W/ActivityManager( 1729): Slow operation: 87ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-16 10:38:30.496 W/System  ( 5704): ClassLoader referenced unknown path: 
+12-16 10:38:30.604 D/nativeloader( 5704): Load 
+/data/app/~~yYfspDYXKd9E2vG7Q2tjlw==/com.google.android.webview-3V_xSIVa8OpPXnZAAuAgVQ==/base.apk!/lib/arm64-v8a/libwebviewchromium.so using class loader ns clns-12 
+(caller=/data/app/~~yYfspDYXKd9E2vG7Q2tjlw==/com.google.android.webview-3V_xSIVa8OpPXnZAAuAgVQ==/base.apk): ok
+12-16 10:38:30.608 D/nativeloader( 5704): Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-12 
+(caller=/data/app/~~yYfspDYXKd9E2vG7Q2tjlw==/com.google.android.webview-3V_xSIVa8OpPXnZAAuAgVQ==/base.apk): ok
+12-16 10:38:31.939 E/chromium(23632): [1216/103831.939487:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:31.941 W/FA-SVC  (23632): Gms url request failed, app: com.videoeditorpro.android, GOOGLE_ANALYTICS, m1.hu: Exception in CronetUrlRequest: 
+net::ERR_CERT_COMMON_NAME_INVALID, ErrorCode=11, InternalErrorCode=-200, Retryable=false
+12-16 10:38:31.942 W/FA-SVC  (23632): Network upload failed. Will retry later. code, error: 0, m1.hu: Exception in CronetUrlRequest: net::ERR_CERT_COMMON_NAME_INVALID, 
+ErrorCode=11, InternalErrorCode=-200, Retryable=false
+12-16 10:38:33.275 I/SmartPower: com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:28/900-1->background(0ms) R(become background) 
+adj=-10000.
+12-16 10:38:33.299 I/ActivityManager( 1729): Start proc 5820:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:28/u0ai28 for  
+{com.android.chrome/org.chromium.content.app.SandboxedProcessService0:28} caller=com.android.chrome
+12-16 10:38:33.351 I/RENDER_TURBO( 5820): onActivityThreadCreate not in white list, 
+pkg=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:28, type=pond
+12-16 10:38:33.364 D/ActivityThread( 5820): setEmbeddedParam packageName=com.android.chrome 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:28 isEmbedded=false isIsolated=true
+12-16 10:38:33.377 I/cr_SplitCompatApp( 5820): version= (815405804) minSdkVersion=29 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:28 isIsolatedProcess=true 
+splits=chrome,config.en,dev_ui,on_demand,stack_unwinder
+12-16 10:38:33.445 W/chromium( 5820): [WARNING:content/app/android/content_main_android.cc:82] android_setCpu already initialized
+12-16 10:38:33.490 I/chromium( 5820): [INFO:third_party/skia/src/ports/SkFontMgr_android_parser.cpp:727] [SkFontMgr Android Parser] '/product/etc/fonts_customization.xml' 
+could not be opened
+12-16 10:38:33.490 I/chromium( 5820): 
+12-16 10:38:35.216 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:35.705 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:35.705 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:35.720 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:35.726 I/Glide   (24163): 	at r05.a(chromium-Chrome.aab-stable-815405804:44)
+12-16 10:38:35.726 I/Glide   (24163): 	at org.chromium.chrome.browser.feed.FeedImageFetchClient.onHttpResponse(chromium-Chrome.aab-stable-815405804:10)
+12-16 10:38:36.610 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:36.610 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:36.624 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:36.631 I/Glide   (24163): 	at r05.a(chromium-Chrome.aab-stable-815405804:44)
+12-16 10:38:36.631 I/Glide   (24163): 	at org.chromium.chrome.browser.feed.FeedImageFetchClient.onHttpResponse(chromium-Chrome.aab-stable-815405804:10)
+12-16 10:38:36.732 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:37.132 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:37.220 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+12-16 10:38:37.420 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:37.420 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:37.434 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:37.790 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:38.675 I/SmartPower: com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:29/900-1->background(0ms) R(become background) 
+adj=-10000.
+12-16 10:38:38.695 I/SmartPower: com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:30/900-1->background(0ms) R(become background) 
+adj=-10000.
+12-16 10:38:38.717 I/ActivityManager( 1729): Start proc 5886:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:29/u0ai29 for  
+{com.android.chrome/org.chromium.content.app.SandboxedProcessService0:29} caller=com.android.chrome
+12-16 10:38:38.755 I/ActivityManager( 1729): Start proc 5888:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:30/u0ai30 for  
+{com.android.chrome/org.chromium.content.app.SandboxedProcessService0:30} caller=com.android.chrome
+12-16 10:38:38.822 I/RENDER_TURBO( 5886): onActivityThreadCreate not in white list, 
+pkg=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:29, type=pond
+12-16 10:38:38.835 I/RENDER_TURBO( 5888): onActivityThreadCreate not in white list, 
+pkg=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:30, type=pond
+12-16 10:38:38.863 D/ActivityThread( 5886): setEmbeddedParam packageName=com.android.chrome 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:29 isEmbedded=false isIsolated=true
+12-16 10:38:38.869 D/ActivityThread( 5888): setEmbeddedParam packageName=com.android.chrome 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:30 isEmbedded=false isIsolated=true
+12-16 10:38:38.870 D/MiuiDecorationController( 2462): relayout::taskId=22451, visible=true, bounds=Rect(0, 0 - 720, 1640), focused=true, oldImmersive=false, 
+newImmersive=false, windowMode=1, activityType=1, displayId=0, baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+callers=com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+12-16 10:38:38.881 D/MiuiDecorationController( 2462): relayout::taskId=22451, visible=true, bounds=Rect(0, 0 - 720, 1640), focused=true, oldImmersive=false, 
+newImmersive=false, windowMode=1, activityType=1, displayId=0, baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+callers=com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+12-16 10:38:38.893 I/cr_SplitCompatApp( 5886): version= (815405804) minSdkVersion=29 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:29 isIsolatedProcess=true 
+splits=chrome,config.en,dev_ui,on_demand,stack_unwinder
+12-16 10:38:38.913 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:38.914 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:38.918 I/cr_SplitCompatApp( 5888): version= (815405804) minSdkVersion=29 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:30 isIsolatedProcess=true 
+splits=chrome,config.en,dev_ui,on_demand,stack_unwinder
+12-16 10:38:38.948 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:38.982 D/MiuiDecorationController( 2462): relayout::taskId=22451, visible=true, bounds=Rect(0, 0 - 720, 1640), focused=true, oldImmersive=false, 
+newImmersive=false, windowMode=1, activityType=1, displayId=0, baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+callers=com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+12-16 10:38:39.036 D/GnssLocationProvider( 1729): setRequest ProviderRequest[@+500ms, HIGH_ACCURACY, WorkSource{10175 com.android.chrome}]
+12-16 10:38:39.038 D/GnssLocationProvider( 1729): startNavigating
+12-16 10:38:39.044 W/chromium( 5886): [WARNING:content/app/android/content_main_android.cc:82] android_setCpu already initialized
+12-16 10:38:39.054 W/chromium( 5888): [WARNING:content/app/android/content_main_android.cc:82] android_setCpu already initialized
+12-16 10:38:39.076 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:39.117 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=4, mLastMiuiPromptInfo=0, mShowPrivacy=true, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=false, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:39.118 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=4, mLastMiuiPromptInfo=0, mShowPrivacy=true, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=false, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:39.118 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=4, mLastMiuiPromptInfo=0, mShowPrivacy=true, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=false, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:39.118 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=4, mLastMiuiPromptInfo=0, mShowPrivacy=true, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=false, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:39.118 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=4, mLastMiuiPromptInfo=0, mShowPrivacy=true, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=false, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:39.136 I/chromium( 5886): [INFO:third_party/skia/src/ports/SkFontMgr_android_parser.cpp:727] [SkFontMgr Android Parser] '/product/etc/fonts_customization.xml' 
+could not be opened
+12-16 10:38:39.136 I/chromium( 5886): 
+12-16 10:38:39.374 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:39.566 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:39.598 I/GnssLocationProvider( 1729): GNSS HAL Requesting location updates from network provider for 10000 millis.
+12-16 10:38:39.599 I/GnssLocationProviderImpl( 1729): is Ni WhiteList Operator ? false
+12-16 10:38:39.607 D/IMiLocation( 1729): android is request, 
+loc_info:10001729networkcom.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda18@261925056
+12-16 10:38:39.607 D/GnssBackgroundUsageOpt( 1729): request: mRequestMap add: 
+10001729networkcom.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda18@261925056
+12-16 10:38:39.608 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:39.617 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:39.631 W/chromium(24163): [WARNING:components/ntp_tiles/most_visited_sites.cc:1080] Download of popular sites failed
+12-16 10:38:39.643 D/agps    ( 1327): [agps][SUPL] config supl_version=2 eCID=1 addr=[supl.google.com] port=7275 tls=1
+12-16 10:38:39.657 D/GnssBackgroundUsageOpt( 1729): remove normal: 
+loc_info:10001729networkcom.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda18@261925056
+12-16 10:38:39.657 D/GnssBackgroundUsageOpt( 1729): remove not by opt, notifyStop: 
+loc_info:10001729networkcom.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda18@261925056
+12-16 10:38:39.657 D/IMiLocation( 1729):  remove, loc_info:10001729networkcom.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda18@261925056
+12-16 10:38:39.838 D/MtkAgpsNative( 1327): [agps] WARNING: tls_version=1, sdcard_cert=0 ca_enable=1 tls_reuse_enable=0
+12-16 10:38:40.060 D/MtkAgpsNative( 1327): sec_ssl_log_peer_cert_warnings: SSL good domain name in cert: supl.google.com vs. supl.google.com
+12-16 10:38:40.060 E/MtkAgpsNative( 1327): [TLS] conn(0), x509->error = 0x0, SEC_ERROR_NONE
+12-16 10:38:40.102 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:40.116 I/ActivityManager( 1729): Killing 5886:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:29/u0a175i-8971 (adj 0): 
+isolated not needed
+12-16 10:38:40.262 D/MtkAgpsNative( 1327): [agps][tls]  info_callback  where=[CONNECT_EXIT] ret=1 SSL_state=[TLS client done]
+12-16 10:38:40.802 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+12-16 10:38:40.957 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:41.769 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:41.776 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:41.776 W/chromium(24163): [WARNING:net/cert/ev_root_ca_metadata.cc:99] Not implemented
+12-16 10:38:41.791 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:42.541 D/MtkAgpsNative( 1327): [agps][tls]  info_callback  where=[WRITE_ALERT] ret=256 SSL_state=[SSL negotiation finished successfully]
+12-16 10:38:42.541 D/MtkAgpsNative( 1327): [agps][tls]  info_callback  Alert type=[warning] desc=[close notify]
+12-16 10:38:42.542 D/agps    ( 1327): [agps][n][Profiling] i=3 type=0 temstamp=1797404920263 msg=[TLS connection: 434 ms]
+12-16 10:38:43.792 E/chromium(23632): [1216/103843.792384:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:43.838 D/GnssLocationProvider( 1729): setRequest ProviderRequest[OFF]
+12-16 10:38:43.840 W/AlarmManager( 1729): Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda26@70e6493
+12-16 10:38:43.840 W/AlarmManager( 1729): Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda25@77ccd0
+12-16 10:38:43.889 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=0, mLastMiuiPromptInfo=4, mShowPrivacy=false, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=true, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:43.890 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=0, mLastMiuiPromptInfo=4, mShowPrivacy=false, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=true, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:43.890 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=0, mLastMiuiPromptInfo=4, mShowPrivacy=false, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=true, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:43.890 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=0, mLastMiuiPromptInfo=4, mShowPrivacy=false, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=true, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:43.890 I/MiuiHomePrivacyController( 2462): onPromptInfoChanged: newMiuiPromptInfo=0, mLastMiuiPromptInfo=4, mShowPrivacy=false, mIsNewMiuiPromptInfo=true, 
+mFirstUseLocationPrompt=false, mReducePromptInfo=true, mOnlyUpdateLocation=true, mLessLocationTip=1
+12-16 10:38:44.195 I/ActivityManager( 1729): Killing 5888:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:30/u0a175i-8970 (adj 0): 
+isolated not needed
+12-16 10:38:45.753 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:46.127 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:46.720 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:46.827 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:47.381 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+12-16 10:38:48.147 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:48.166 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:48.639 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:48.689 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:49.863 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:49.882 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:52.482 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+12-16 10:38:53.410 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+12-16 10:38:53.714 D/nativeloader( 6059):   com_android_conscrypt: libjavacrypto.so
+12-16 10:38:53.807 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:54.085 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:54.245 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:54.301 W/System  ( 6087): ClassLoader referenced unknown path: 
+12-16 10:38:54.449 D/nativeloader( 6087): Load 
+/data/app/~~yYfspDYXKd9E2vG7Q2tjlw==/com.google.android.webview-3V_xSIVa8OpPXnZAAuAgVQ==/base.apk!/lib/arm64-v8a/libwebviewchromium.so using class loader ns clns-13 
+(caller=/data/app/~~yYfspDYXKd9E2vG7Q2tjlw==/com.google.android.webview-3V_xSIVa8OpPXnZAAuAgVQ==/base.apk): ok
+12-16 10:38:54.452 D/nativeloader( 6087): Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-13 
+(caller=/data/app/~~yYfspDYXKd9E2vG7Q2tjlw==/com.google.android.webview-3V_xSIVa8OpPXnZAAuAgVQ==/base.apk): ok
+12-16 10:38:54.456 I/chromium( 6087): [1216/103854.455315:INFO:android_webview/browser/variations/variations_seed_loader.cc:63] Failed to open file for reading.: No such 
+file or directory (2)
+12-16 10:38:54.482 I/SmartPower: com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService-1->background(0ms) R(become background) 
+adj=-10000.
+12-16 10:38:54.509 I/ActivityManager( 1729): Start proc 6153:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i139 for  
+{com.piccolo.footballi.server/org.chromium.content.app.SandboxedProcessService0:0} caller=com.piccolo.footballi.server
+12-16 10:38:54.558 I/RENDER_TURBO( 6153): onActivityThreadCreate not in white list, 
+pkg=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0, type=pond
+12-16 10:38:54.571 D/ActivityThread( 6153): setEmbeddedParam packageName=com.piccolo.footballi.server 
+processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 isEmbedded=false isIsolated=true
+12-16 10:38:54.586 I/cr_WebViewApkApp( 6153): version= (812709203) minSdkVersion=29 
+processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 splits=<none>
+12-16 10:38:54.613 I/ActivityManager( 1729): Killing 4323:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a148i138 (adj 
+800): empty #9
+12-16 10:38:54.679 E/chromium(23632): [ERROR:android_webview/browser/aw_browser_terminator.cc:176] Renderer process (4323) crash detected (code -1).
+12-16 10:38:54.709 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+12-16 10:38:54.719 D/libMEOW ( 6087): meow new tls: 0xb400007a45cc3110
+12-16 10:38:54.737 W/chromium( 6153): [WARNING:content/app/android/content_main_android.cc:82] android_setCpu already initialized
+12-16 10:38:54.769 I/chromium( 6153): [INFO:third_party/skia/src/ports/SkFontMgr_android_parser.cpp:724] [SkFontMgr Android Parser] '/product/etc/fonts_customization.xml' 
+could not be opened
+12-16 10:38:54.769 I/chromium( 6153): 
+12-16 10:38:54.894 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:54.921 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:55.508 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:55.778 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:55.900 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:56.093 E/chromium(23632): [1216/103856.093847:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+12-16 10:38:56.231 E/chromium( 6087): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:56.673 E/chromium(23632): [1216/103856.673476:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:38:56.674 W/FA-SVC  (23632): Gms url request failed, app: com.videoeditorpro.android, GOOGLE_ANALYTICS, m1.hu: Exception in CronetUrlRequest: 
+net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH, ErrorCode=11, InternalErrorCode=-113, Retryable=false
+12-16 10:38:56.675 W/FA-SVC  (23632): Network upload failed. Will retry later. code, error: 0, m1.hu: Exception in CronetUrlRequest: 
+net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH, ErrorCode=11, InternalErrorCode=-113, Retryable=false
+12-16 10:38:57.614 I/SmartPower: com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessServicebackground->idle(3132ms) R(service end 
+com.piccolo.footballi.server/org.chromium.content.app.SandboxedProcessService0:0) adj=925.
+12-16 10:38:57.850 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+12-16 10:38:58.015 W/chromium(24163): [WARNING:net/spdy/spdy_session.cc:3198] Received HEADERS for invalid stream 7
+12-16 10:38:58.424 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:58.683 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:58.945 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:38:59.389 D/libMEOW ( 6321): meow new tls: 0xb400007a45c830d0
+12-16 10:39:00.096 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:00.806 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+12-16 10:39:00.839 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:01.180 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+12-16 10:39:01.365 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:01.557 W/View    (24163): requestLayout() improperly called by org.chromium.chrome.browser.omnibox.UrlBarApi26{dacf0f0 VFED..CL. ..S...ID 265,0-455,112 
+#7f010f7e app:id/url_bar aid=1073741824} during layout: running second layout pass
+12-16 10:39:01.642 D/MiuiDecorationController( 2462): relayout::taskId=22451, visible=true, bounds=Rect(0, 0 - 720, 1640), focused=true, oldImmersive=false, 
+newImmersive=false, windowMode=1, activityType=1, displayId=0, baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+callers=com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+12-16 10:39:01.708 D/MiuiDecorationController( 2462): relayout::taskId=22451, visible=true, bounds=Rect(0, 0 - 720, 1640), focused=true, oldImmersive=false, 
+newImmersive=false, windowMode=1, activityType=1, displayId=0, baseActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+topActivity=ComponentInfo{com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}, 
+callers=com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.decoration.MiuiDecorationController.relayout:4 
+com.android.wm.shell.multitasking.miuimultiwinswitch.miuiwindowdecor.MulWinSwitchDecorViewModel.onTaskInfoChanged:18 
+com.android.wm.shell.multitasking.common.taskmanager.MultiTaskingTaskListener.onTaskInfoChanged:47 com.android.wm.shell.ShellTaskOrganizer.onTaskInfoChanged:136 
+android.window.TaskOrganizer$1.lambda$onTaskInfoChanged$6:300 
+12-16 10:39:01.789 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:01.792 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:01.981 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:02.496 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:02.548 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:02.764 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -100
+12-16 10:39:03.429 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:03.434 I/Glide   (24163): 	at r05.a(chromium-Chrome.aab-stable-815405804:44)
+12-16 10:39:03.434 I/Glide   (24163): 	at org.chromium.chrome.browser.feed.FeedImageFetchClient.onHttpResponse(chromium-Chrome.aab-stable-815405804:10)
+12-16 10:39:03.603 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:03.709 E/ProcessStats( 1729): Executing service ServiceState{41a897c org.chromium.content.app.SandboxedProcessService0 pkg=com.android.chrome proc=7eb3b28} 
+without owner
+12-16 10:39:03.714 E/ProcessStats( 1729): Binding service ServiceState{41a897c org.chromium.content.app.SandboxedProcessService0 pkg=com.android.chrome proc=7eb3b28} 
+without owner
+12-16 10:39:03.715 E/ProcessStats( 1729): Starting service ServiceState{41a897c org.chromium.content.app.SandboxedProcessService0 pkg=com.android.chrome proc=7eb3b28} 
+without owner
+12-16 10:39:03.716 E/ProcessStats( 1729): Binding service ServiceState{41a897c org.chromium.content.app.SandboxedProcessService0 pkg=com.android.chrome proc=7eb3b28} 
+without owner
+12-16 10:39:03.716 I/ActivityManager( 1729): Killing 5820:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:28/u0a175i-8972 (adj 0): 
+isolated not needed
+12-16 10:39:04.039 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:04.708 I/SmartPower: com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:31/900-1->background(0ms) R(become background) 
+adj=-10000.
+12-16 10:39:04.729 I/ActivityManager( 1729): Start proc 6447:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:31/u0ai31 for  
+{com.android.chrome/org.chromium.content.app.SandboxedProcessService0:31} caller=com.android.chrome
+12-16 10:39:04.777 I/RENDER_TURBO( 6447): onActivityThreadCreate not in white list, 
+pkg=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:31, type=pond
+12-16 10:39:04.789 D/ActivityThread( 6447): setEmbeddedParam packageName=com.android.chrome 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:31 isEmbedded=false isIsolated=true
+12-16 10:39:04.801 I/cr_SplitCompatApp( 6447): version= (815405804) minSdkVersion=29 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:31 isIsolatedProcess=true 
+splits=chrome,config.en,dev_ui,on_demand,stack_unwinder
+12-16 10:39:04.835 W/chromium( 6447): [WARNING:content/app/android/content_main_android.cc:82] android_setCpu already initialized
+12-16 10:39:04.861 I/chromium( 6447): [INFO:third_party/skia/src/ports/SkFontMgr_android_parser.cpp:727] [SkFontMgr Android Parser] '/product/etc/fonts_customization.xml' 
+could not be opened
+12-16 10:39:04.861 I/chromium( 6447): 
+12-16 10:39:04.915 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -101
+12-16 10:39:06.231 E/chromium(24145): [1216/103906.230531:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:06.827 E/chromium(24145): [1216/103906.827452:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:06.835 W/CCTUploader(24145): 	at 
+org.chromium.net.impl.CronetUrlRequest.onNativeAdapterDestroyed(:com.google.android.gms.dynamite_cronetdynamite@264863035@26.48.63 (260400-0):71)
+12-16 10:39:06.835 W/CCTUploader(24145): Caused by: m1.hu: Exception in CronetUrlRequest: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH, ErrorCode=11, InternalErrorCode=-113, 
+Retryable=false
+12-16 10:39:06.835 W/CCTUploader(24145): 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@264863035@26.48.63 (260400-0):4)
+12-16 10:39:07.048 E/chromium(23632): [1216/103907.048027:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:07.049 W/CCTUploader(23632): 	at 
+org.chromium.net.impl.CronetUrlRequest.onNativeAdapterDestroyed(:com.google.android.gms.dynamite_cronetdynamite@264863035@26.48.63 (260400-0):71)
+12-16 10:39:07.049 W/CCTUploader(23632): Caused by: m1.hu: Exception in CronetUrlRequest: net::ERR_CERT_COMMON_NAME_INVALID, ErrorCode=11, InternalErrorCode=-200, 
+Retryable=false
+12-16 10:39:07.049 W/CCTUploader(23632): 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@264863035@26.48.63 (260400-0):4)
+12-16 10:39:07.504 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:07.516 I/ActivityManager( 1729): Killing 6447:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:31/u0a175i-8969 (adj 0): 
+isolated not needed
+12-16 10:39:08.307 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -113
+12-16 10:39:09.040 I/SmartPower: com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:32/900-1->background(0ms) R(become background) 
+adj=-10000.
+12-16 10:39:09.066 I/ActivityManager( 1729): Start proc 6509:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:32/u0ai32 for  
+{com.android.chrome/org.chromium.content.app.SandboxedProcessService0:32} caller=com.android.chrome
+12-16 10:39:09.118 I/RENDER_TURBO( 6509): onActivityThreadCreate not in white list, 
+pkg=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:32, type=pond
+12-16 10:39:09.126 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:09.131 D/ActivityThread( 6509): setEmbeddedParam packageName=com.android.chrome 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:32 isEmbedded=false isIsolated=true
+12-16 10:39:09.145 I/cr_SplitCompatApp( 6509): version= (815405804) minSdkVersion=29 
+processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:32 isIsolatedProcess=true 
+splits=chrome,config.en,dev_ui,on_demand,stack_unwinder
+12-16 10:39:09.192 W/chromium( 6509): [WARNING:content/app/android/content_main_android.cc:82] android_setCpu already initialized
+12-16 10:39:09.223 I/chromium( 6509): [INFO:third_party/skia/src/ports/SkFontMgr_android_parser.cpp:727] [SkFontMgr Android Parser] '/product/etc/fonts_customization.xml' 
+could not be opened
+12-16 10:39:09.223 I/chromium( 6509): 
+12-16 10:39:09.636 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:09.649 I/ActivityManager( 1729): Killing 6509:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:32/u0a175i-8968 (adj 0): 
+isolated not needed
+12-16 10:39:10.319 E/chromium(24163): [ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+12-16 10:39:13.080 W/PluginClassLoader( 6565): setOptPluginClassLoaderEnabled: true
+12-16 10:39:13.080 W/AppComponentFactory( 6565): PluginClassLoaderOpt enabled
+12-16 10:39:13.083 W/AppComponentFactory( 6565): requestVanillaClassLoader : true
+12-16 10:39:13.184 D/libMEOW ( 6565): meow new tls: 0xb400007a45c730c0
+
+
